@@ -71,11 +71,11 @@
         "rev": "691e2303c057f6e3dec6f4c7ea5c10adab166d5f",
         "revCount": 74,
         "type": "git",
-        "url": "https://git.corbet.ch/corbet-nix/nixk3s-corbet-ch.git"
+        "url": "https://git.corbet.ch/corbet-nix/nixk3s.git"
       },
       "original": {
         "type": "git",
-        "url": "https://git.corbet.ch/corbet-nix/nixk3s-corbet-ch.git"
+        "url": "https://git.corbet.ch/corbet-nix/nixk3s.git"
       }
     },
     "nixpkgs": {

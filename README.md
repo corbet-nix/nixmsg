@@ -175,7 +175,7 @@ repository sets to `"chat"`) and `nixmsg.clusterPlatform.origin`.
 
 ```nix
 {
-  inputs.nixmsg.url = "git+https://git.corbet.ch/corbet-nix/nixmsg-corbet-ch.git?allRefs=1";
+  inputs.nixmsg.url = "git+https://git.corbet.ch/corbet-nix/nixmsg.git?allRefs=1";
 
   outputs = { nixpkgs, nixmsg, ... }: {
     nixosConfigurations.host-a = nixpkgs.lib.nixosSystem {
